@@ -7,4 +7,4 @@ Collaborators:
 - [Michael]()
 - [Angel]()
 - [Sebastian]()
-- [Joshua] ( )
+- [Joshua] (https://github.com/JoshuaFLozano/sentani-labbook)
